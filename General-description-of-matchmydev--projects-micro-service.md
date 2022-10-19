@@ -1,1 +1,0 @@
-This micro-service enables managers to create project sheets, modify them, and consult them; a developer can read and examine them and eventually add a project to her/his favorite. 
