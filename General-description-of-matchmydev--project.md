@@ -1,1 +1,0 @@
-This microservice enables managers to create project sheets, modify them, and consult them; a developer can consult them.
