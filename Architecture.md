@@ -7,9 +7,9 @@
 ### API Web Service
 * This is a logic of treatments of 
 * API allows sharing of information between Front and DB
-* It exchanges services with the front of the application
+* API request DB 
 
 ### Data
 * DB stocks all information
 * DB permits to manipulate of data
-* DB is a guarantee of the correct flow of creating, updating and deleting of data
+* DB is a guarantee of the correct flow of creating, updating, and deleting data
