@@ -27,4 +27,4 @@ Lucienne is a software engineer at Société Générale for 5 years. For 3 years
 ### Goals:
 1. Find new interesting mission 
 2. Progressing in her skills
-3. Having a raise
+3. Having a salary increase
