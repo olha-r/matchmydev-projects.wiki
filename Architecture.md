@@ -13,3 +13,5 @@
 * DB stocks all information
 * DB permits to manipulate of data
 * DB is a guarantee of the correct flow of creating, updating, and deleting data
+
+![Architecture of matchmydev](https://dev-to-uploads.s3.amazonaws.com/uploads/articles/oc81znoxzwr1lbkyna1h.jpeg)
