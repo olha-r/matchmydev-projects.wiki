@@ -32,6 +32,8 @@ Animate the meetings
 * **The development team members**
 The development team members perform the tasks of designing, building, integrating, and testing product backlog items.
 
+![scrum_roles](https://www.scrum-institute.org/images_scrum/Scrum_Roles_Stakeholders.jpg)
+
 ### The four Scrum rituels are:
 * Daily meeting
 * Sprint planning
