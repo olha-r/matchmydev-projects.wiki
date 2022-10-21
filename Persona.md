@@ -29,13 +29,13 @@ Lucienne is a software engineer at Société Générale for 5 years. She has bee
 2. Develop her skills
 3. Having a salary increase
 
-##Tech lead 
+## Tech lead 
 Benoit is a tech lead in the company over several years. Now, experienced developer, benoit wishes to participate in a new project with JAVA as its main technology and using the method of pair programming. 
 
-###Frustations : 
+### Frustations : 
 1.	Difficulty to change a project
 2.	Difficulty to find criteria.. 
 
 
-###Goals :
+### Goals :
  Validate other evaluations of other IT profiles and can look for projects so that to participate.
