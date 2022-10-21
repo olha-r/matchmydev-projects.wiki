@@ -1,6 +1,6 @@
 ## Persona (Manager)
 George ROBINSON, he is a software project manager. He has a lot of projects that need web developers in different programming languages.  
-He is frustrated because he will start a project in 2 weeks but he cannot find qualified Java developers. He wants programmers to be familiar with Agility method, they can communicate in English and can use Azur Cloud. He is interested in finding developers that meet his needs. 
+He is frustrated because he will start a project in 2 weeks but he cannot find qualified Java developers. He wants programmers to be familiar with the Agility method, they can communicate in English and can use Azur Cloud. He is interested in finding developers that meet his needs. 
 
 ### Frustrations:
 1. Difficulty finding professional developers 
@@ -22,7 +22,7 @@ Lucienne is a software engineer at Société Générale for 5 years. For 3 years
 
 ### Frustrations:
 1. Difficulty to change a project
-2. Difficulty to know which projects are in
+2. Difficulty to know which projects are enterprise
 
 ### Goals:
 1. Find new interesting mission 
