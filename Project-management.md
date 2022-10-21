@@ -17,7 +17,7 @@ Our client needs to follow the progress of his project, test it on each stage of
 
 _Agile project management following the Scrum method consists of a series of sprints_
 
-Scrum has three roles:
+### Scrum has three roles:
 * Product owner : 
 Managing and priorizing the product backlog
 Translating client’s demands into tasks 
