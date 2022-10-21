@@ -17,7 +17,7 @@ He is frustrated because he will start a project in 2 weeks but he cannot find q
 2. Finding professional profiles of developers for his projects
 3. Put him in contact with developers who meet his needs 
 
-## Persona (software engineer) 
+## Persona (developers) 
 Lucienne is a software engineer at Société Générale for 5 years. She has been working on the same project for 3 yers et she starts to be annoyed. She would like to progress in her work. So she thinks to change her job. 
 
 ### Frustrations:
