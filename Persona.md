@@ -17,7 +17,7 @@ He is frustrated because he will start a project in 2 weeks but he cannot find q
 2. Finding professional profiles of developers for his projects
 3. Put him in contact with developers who meet his needs 
 
-## Persona (Developers) 
+## Persona (Developer) 
 Lucienne is a software engineer at Société Générale for 5 years. She has been working on the same project for 3 yers et she starts to be annoyed. She would like to progress in her work. So she thinks to change her job. 
 
 ### Frustrations:
@@ -29,7 +29,7 @@ Lucienne is a software engineer at Société Générale for 5 years. She has bee
 2. Develop her skills
 3. Having a salary increase
 
-## Tech lead 
+## Persona (Tech lead) 
 Benoit is a tech lead in a company for several years. Now, he becomes experienced developer, Benoit would like to participate in a new project in JAVA as its main technology and using pair programming method. 
 
 ### Frustations : 
