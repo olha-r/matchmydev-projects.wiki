@@ -22,4 +22,4 @@ A mockup is an interface image that has been transformed into a dynamic and navi
 ## What Is the Prototype?
 The prototype stage is when the interfaces become functional.
 
-We will use the [graphic charter](https://docs.google.com/presentation/d/1Qnaewt9YcsMf1rfcOCMnXvie7jGucrEh/edit?usp=sharing&ouid=102306136612372614687&rtpof=true&sd=true) of the company
+We will use the [graphic charter](https://docs.google.com/presentation/d/1Qnaewt9YcsMf1rfcOCMnXvie7jGucrEh/edit?usp=sharing&ouid=102306136612372614687&rtpof=true&sd=true) proposed by company.
