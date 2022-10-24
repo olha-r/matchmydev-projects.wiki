@@ -53,5 +53,5 @@ Sprint reviews focus on the product being developed, specifically on the potenti
 The sprint retrospective is the second ritual to take place after a sprint has been completed. This is where the Scrum Team meets to reflect on their previous Sprint and to figure out how to improve as a team by asking – what went well, what did not and what can be improved. It allows the team to focus on its overall performance and identify strategies for continuous improvement.
 
 ## Collaborative tools
-For tracking the progress of our application we use **GitHub**. This platform permits not only following code progress and changes of each collaborator but also helps to create dynamic workflows and team agility. 
-Thanks to GitHub project planning for developers we can create issues, break them into tasks, track relationships, add custom fields, and have conversations. Every member of the team can see the totality of the project track progress and manage her/his work on the project. 
+For tracking the progress of our application, we use **GitHub**. This platform allows not only following code progress and changes of each collaborator, but also helps to create dynamic workflows and team agility. 
+Thanks to GitHub project planning for developers, we can create issues, break them into tasks, track relationships, add custom fields, and have conversations. Every member of the team can see the totality of the project track progress and manage her/his work on the project. 
