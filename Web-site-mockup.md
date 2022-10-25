@@ -19,8 +19,9 @@ The wireframe is the logical continuation of zoning. Each block produced in the 
 The goal is to define the organization of elements and shapes without working on the visual aspect as the graphics will intervene later.
 The wireframe, as a useful communication tool, helps clients express their wishes clearly.
 
-![zoning-project-desktop](https://user-images.githubusercontent.com/77837284/197809069-6372ad03-9a05-42c2-a67c-9da4ada7cb9c.jpg)
-![zoning-project-phone](https://user-images.githubusercontent.com/77837284/197809071-ac27eda9-288c-472b-80f6-15f8c8a0d4e4.jpg)
+<img width="583" alt="wireframe-project-desktop" src="https://user-images.githubusercontent.com/77837284/197809452-8920f7ea-4b4f-45a4-b035-8c3ccaccc4b9.png">
+<img width="244" alt="wireframe-project-phone" src="https://user-images.githubusercontent.com/77837284/197809460-7f083353-99d5-4c82-8dcd-92235649895c.png">
+
 
 ## What Is Mockup?
 A mockup is an interface image that has been transformed into a dynamic and navigable HTML page (an operation carried out using special interface design software).
