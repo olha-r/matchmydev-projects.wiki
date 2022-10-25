@@ -5,9 +5,9 @@ A tech stack is the combination of technologies that we will use to build and ru
 This is the most basic building block of the web. "Hypertext" - because it links web pages between them on the same website and between different websites. "Markup" - because it uses markup to annotate text, images, and other content for display in a web browser.
 
 ## CSS (Cascading Style Sheets)
-This is stylesheet language to describe a style of HTML XTL
+This is stylesheet language to describe a style of HTML or XTL. CSS describes how the layout should look and be displayed on the screen of the device. One CSS file can control the layout of many HTML pages. 
 
 ## Bootstrap 
-Bootstrap enables you to utilize ready made blocks of code to help you get started.
-Bootstrap is a great choice for making a responsive website. indeed, with bootstrap you don’t need to apply media queries in your css file. it does the adjustment of web page dynamically on all screen sizes. it is very easy and simple to use in web designing.
-Finally, there is no restriction at all. bootstrap is available on github where developers can contribute their efforts.
+Bootstrap enables you to utilize ready-made blocks of code to help you get started.
+Bootstrap is a great choice for making a responsive website. indeed, with bootstrap, you don’t need to apply media queries in your CSS file. it does the adjustment of the web page dynamically on all screen sizes. it is very easy and simple to use in web designing.
+Finally, there is no restriction at all. bootstrap is available on GitHub where developers can contribute their efforts.
