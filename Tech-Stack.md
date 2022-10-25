@@ -6,3 +6,8 @@ This is the most basic building block of the web. "Hypertext" - because it links
 
 ## CSS (Cascading Style Sheets)
 This is stylesheet language to describe a style of HTML XTL
+
+## Bootstrap 
+Bootstrap enables you to utilize ready made blocks of code to help you get started.
+Bootstrap is a great choice for making a responsive website. indeed, with bootstrap you don’t need to apply media queries in your css file. it does the adjustment of web page dynamically on all screen sizes. it is very easy and simple to use in web designing.
+Finally, there is no restriction at all. bootstrap is available on github where developers can contribute their efforts.
