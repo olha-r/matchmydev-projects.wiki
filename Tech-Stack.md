@@ -4,4 +4,5 @@ A tech stack is the combination of technologies that we will use to build and ru
 ## HTML (HyperText Markup Language)
 This is the most basic building block of the web. "Hypertext" - because it links web pages between them on the same website and between different websites. "Markup" - because it uses markup to annotate text, images, and other content for display in a web browser.
 
-## CSS
+## CSS (Cascading Style Sheets)
+This is stylesheet language to describe a style of HTML XTL
