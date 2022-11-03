@@ -13,3 +13,4 @@ Bootstrap is a great choice for making a responsive website. indeed, with bootst
 Finally, there is no restriction at all. bootstrap is available on GitHub where developers can contribute their efforts.
 
 ##JavaScript
+Javascript is the most popular programing language used to build web applications. 
