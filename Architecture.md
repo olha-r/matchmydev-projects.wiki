@@ -1,3 +1,4 @@
+
 ## Architecture of matchmydev-projects
 
 ### Presentation layer
@@ -12,6 +13,11 @@
 ### Data management layer
 * DB stocks all the date
 * DB allows the manipulation  of data
-* DB guarantee the correct flow of creating, updating, and deleting data
+* DB guarantees the correct flow of creating, updating, and deleting data
 
 ![Architecture of matchmydev](https://dev-to-uploads.s3.amazonaws.com/uploads/articles/oc81znoxzwr1lbkyna1h.jpeg)
+
+## Matchmydev MPA architecture.
+ 
+
+## Matchmydev-projects SPA architecture.
