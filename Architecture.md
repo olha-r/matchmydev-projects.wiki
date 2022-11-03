@@ -76,13 +76,13 @@ In the context of client-side JavaScript, routing is the process of taking the U
 The key concept in routing is that it connects hash patterns with views in our application to organise the states of the application, switching between different views, each view has unique URL.
 That is why we decided to use routing, which will allow to move between pages easily and very quickly. 
 
-##Module 
+## Module 
 
 We decided to use module to divise our code into "hermetic" modules, to do isolate scripting tasks, thus avoiding unintended interactions with the rest of our code.
 It will be easy to maintain, more readable and better structured by organising them in the form of modules, thus minimising the risks of involuntary interaction.
 Using modules is dependent on the import and export statements and modern browsers have started to support module functionality natively, so it will be easy to import them where needed.
 
-##Structure of the project 
+## Structure of the project 
 
 We divided our project according to to the roles
 We created front-end section called front-vanilla. It consists of two main folders src and resources.
