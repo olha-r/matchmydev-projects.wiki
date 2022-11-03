@@ -26,6 +26,10 @@ Multi-page application is the most popular design pattern on the web but it dema
  
 
 ## Matchmydev-projects SPA Frontend architecture.
+For Matchmydev-projects we use SPA design pattern.
+
+### SPA 
+This is the more and more used architecture even for big companies like Twitter or Facebook. It doesn't need a reload to navigate between different views of the page.  A SPA moves logic from the server to the client, with the role of the web server evolving into a pure data API or web service.
 
 ## What is a REST API ? 
 
