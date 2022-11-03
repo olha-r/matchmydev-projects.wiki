@@ -26,3 +26,25 @@
 
 An API, or application programming interface, is a set of rules that define how applications or devices can connect to and communicate with each other. A REST API is an API that conforms to the design principles of the REST, or representational state transfer architectural style.  REST provides a relatively high level of flexibility and freedom for developers. This flexibility is just one reason why REST APIs have emerged as a common method for connecting components and applications in a microservices.
 
+
+## Error handling
+
+In this project, We will take into account several possible HTTP errors. Here are the main ones : 
+
+**Error 400 bad request**
+
+A 400 Bad Request Error occurs when a request sent to the website server is incorrect or corrupt, and the server receiving the request can’t understand it.
+There are various root causes that can trigger the 400 Bad Request error : Url String Syntaxt error for example. 
+
+**Error 401 unauthorized**
+ 
+The 401 error is an HTTP status code that means the page you were trying to access cannot be loaded until you first log in with a valid user ID and password.
+
+**Error 403 forbidden  **
+
+The 403 (Forbidden) status code indicates that the server understood the request but refuses to authorize it.. 
+
+**Error  404  not found  **
+
+The 404 Bad Request Error is a response from the server stating that the request could not be found. It indicates that the browser was able to communicate with the server, but the requested page that the client is trying to view could not be generated.
+
