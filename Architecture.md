@@ -44,7 +44,7 @@ The 401 error is an HTTP status code that means the page you were trying to acce
 
 The 403 (Forbidden) status code indicates that the server understood the request but refuses to authorize it.. 
 
-**Error  404  not found  **
+****Error  404  not found ****
 
 The 404 Bad Request Error is a response from the server stating that the request could not be found. It indicates that the browser was able to communicate with the server, but the requested page that the client is trying to view could not be generated.
 
