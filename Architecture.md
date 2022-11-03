@@ -70,7 +70,8 @@ The 404 Bad Request Error is a response from the server stating that the request
 **Error 500 internal servor error**
 
 The 500 status code "internal server error"  it's an error on the server-side. This means that the server encountered something unexpected that prevented it from fulfilling the request.
-##Routing 
+
+## Routing 
 
 In the context of client-side JavaScript, routing is the process of taking the URL hash ( everything after the # in location ) and converting the hash pattern into an action inside our application.
 The key concept in routing is that it connects hash patterns with views in our application to organise the states of the application, switching between different views, each view has unique URL.
