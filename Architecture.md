@@ -18,6 +18,11 @@
 ![Architecture of matchmydev](https://dev-to-uploads.s3.amazonaws.com/uploads/articles/oc81znoxzwr1lbkyna1h.jpeg)
 
 ## Matchmydev MPA Frontend Architecture.
+The whole project Matchmydev is a multi-page application. Different functions of applications like authentification,  skills, profiles, and projects are different single-page applications that will communicate with each other.
+
+### MPA
+
+Multi-page application is the most popular design pattern on the web but it demands reloading a web page to load or send data from or to the server from the user browser.
  
 
 ## Matchmydev-projects SPA Frontend architecture.
