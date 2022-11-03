@@ -17,7 +17,7 @@
 
 ![Architecture of matchmydev](https://dev-to-uploads.s3.amazonaws.com/uploads/articles/oc81znoxzwr1lbkyna1h.jpeg)
 
-## Matchmydev MPA architecture.
+## Matchmydev MPA Frontend Architecture.
  
 
-## Matchmydev-projects SPA architecture.
+## Matchmydev-projects SPA Frontend architecture.
