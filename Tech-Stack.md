@@ -13,4 +13,4 @@ Bootstrap is a great choice for making a responsive website. indeed, with bootst
 Finally, there is no restriction at all. bootstrap is available on GitHub where developers can contribute their efforts.
 
 ## JavaScript
-Javascript is the most popular programing language used to build web applications. 
+Javascript is the most popular programing language used to build web applications. It's a high-level (it uses natural language elements to be easier to use by a human) just-in-time compiled (involves compilation during the execution of the program) language that conformed to ECMAScript standards. JS has a dynamic typing ()
