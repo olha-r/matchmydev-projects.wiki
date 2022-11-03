@@ -49,6 +49,7 @@ The 403 (Forbidden) status code indicates that the server understood the request
 The 404 Bad Request Error is a response from the server stating that the request could not be found. It indicates that the browser was able to communicate with the server, but the requested page that the client is trying to view could not be generated.
 
 **Error 500 internal servor error**
+
 The 500 status code "internal server error"  it's an error on the server-side. This means that the server encountered something unexpected that prevented it from fulfilling the request.
 
 
