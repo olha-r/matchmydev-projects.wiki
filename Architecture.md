@@ -30,8 +30,13 @@ For Matchmydev-projects we use SPA design pattern.
 
 ### SPA 
 This is the more and more used architecture even for big companies like Twitter or Facebook. It doesn't need a reload to navigate between different views of the page.  A SPA moves logic from the server to the client, with the role of the web server evolving into a pure data API or web service.
+**The advantages to use SPA **
+* high speed to load, ease, and effectiveness
+* mobile friendly
+* easier navigation
+* simplified development model ( the application is usually fully coded in the server, and data and UI state in the server are shared in the same memory space with no need for custom client/server communication bridges )  
 
-## What is a REST API ? 
+## What is a REST API? 
 
 An API, or application programming interface, is a set of rules that define how applications or devices can connect to and communicate with each other. A REST API is an API that conforms to the design principles of the REST, or representational state transfer architectural style.  REST provides a relatively high level of flexibility and freedom for developers. This flexibility is just one reason why REST APIs have emerged as a common method for connecting components and applications in a microservices.
 
