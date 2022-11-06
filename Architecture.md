@@ -85,8 +85,7 @@ Using modules is dependent on the import and export statements and modern brows
 
 ## Structure of the project 
 
-We divided our project according to to the roles
-We created front-end section called front-vanilla. It consists of two main folders src and resources.
+We divided our project according to to the main roles so we created front-end section called front-vanilla. It consists of two main folders src and resources.
 Src folder has components, resources and the main file index.html
 Components folder has errors folder, project-create folder and menu file. Inside error folder, we have four modules to handle errors. Inside project-create folder, we have form modules to create the form.
 Resources folder has a static data that we will use in the project. It includes i18n, css and images.
