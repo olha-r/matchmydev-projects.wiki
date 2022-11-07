@@ -22,7 +22,7 @@ The whole project Matchmydev is a multi-page application. Different functions of
 
 ### MPA
 
-Multi-page application is the most popular design pattern on the web but it demands reloading a web page to load or send data from or to the server from the user browser.
+Multi-page application is the most popular design pattern on the web but any data change or transfer to the server results in either a new page or a site reload.
  
 
 ## Matchmydev-projects SPA Frontend architecture.
