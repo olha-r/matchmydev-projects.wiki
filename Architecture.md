@@ -41,7 +41,7 @@ This is the more used architecture even for big companies like Twitter or Facebo
 An API signifie application programming interface. It is a set of rules that define how applications or devices can communicate with each other. A REST API is a representational state transfer architectural style. API conforms to the design principles of the REST. REST provides a relatively high level of flexibility and freedom for developers. This flexibility is just one reason why REST APIs have became a common method for connecting components and applications in a microservices.
 
 ## JSON format
-**JSON** (JavaScript Object Notation) is the most widely used **data format for data exchange between clients and servers ** on the web. 
+**JSON** (JavaScript Object Notation) is the most widely used **data** format for data exchange between clients and servers on the web. 
 JSON is a human-readable as well as a machine-readable format. At present JSON is a privileged format because it is easy to understand and write. Applications/libraries can parse the JSON documents – humans can also look at the data and derive the meaning from it.
 JavaScript provides excellent support for producing (serializing) and consuming (deserializing) JSON data.
 The standard file type for storing a JSON document in the filesystem is .json.
