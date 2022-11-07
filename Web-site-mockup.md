@@ -32,9 +32,7 @@ The wireframe, as a useful communication tool, helps clients express their wishe
 
 ### The wireframe of page search a project
 ![wireframe page search project desktop](https://cdn.discordapp.com/attachments/1027579543181078582/1039203068073480242/Capture_decran_2022-11-07_a_16.41.40.png)
-
 ![Wireframe search project ipad](https://cdn.discordapp.com/attachments/1027579543181078582/1039203067331092641/Capture_decran_2022-11-07_a_16.32.31.png)
-
 ![wireframe page search project mobile](https://cdn.discordapp.com/attachments/1027579543181078582/1039203067612102666/Capture_decran_2022-11-07_a_16.31.45.png)
 
 ## What Is Mockup?
