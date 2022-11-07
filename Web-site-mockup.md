@@ -26,10 +26,16 @@ The wireframe is the logical continuation of zoning. Each block produced in the 
 The goal is to define the organization of elements and shapes without working on the visual aspect as the graphics will intervene later.
 The wireframe, as a useful communication tool, helps clients express their wishes clearly.
 
-
+### The wireframe of page create a projest
 <img width="531" alt="Capture d’écran 2022-11-04 à 16 47 46" src="https://user-images.githubusercontent.com/77837284/200018462-e1fef7a4-5150-4be6-a6e7-556980923cae.png">
 <img width="283" alt="Capture d’écran 2022-11-04 à 15 12 20" src="https://user-images.githubusercontent.com/77837284/200018494-542285e9-611a-4901-ad20-f756a5ed7caf.png">
 
+### The wireframe of page search a project
+![wireframe page search project desktop](https://cdn.discordapp.com/attachments/1027579543181078582/1039203068073480242/Capture_decran_2022-11-07_a_16.41.40.png)
+
+![Wireframe search project ipad](https://cdn.discordapp.com/attachments/1027579543181078582/1039203067331092641/Capture_decran_2022-11-07_a_16.32.31.png)
+
+![wireframe page search project mobile](https://cdn.discordapp.com/attachments/1027579543181078582/1039203067612102666/Capture_decran_2022-11-07_a_16.31.45.png)
 
 ## What Is Mockup?
 A mockup is an interface image that has been transformed into a dynamic and navigable HTML page (an operation carried out using special interface design software).
