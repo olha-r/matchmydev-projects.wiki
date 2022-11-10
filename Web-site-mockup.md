@@ -20,6 +20,11 @@ By defining the general organization of pages at an early stage and showing it t
 ![Zoning page search project mobile](https://cdn.discordapp.com/attachments/1027579543181078582/1038108008233848862/Capture_decran_2022-11-04_a_14.38.05.png)
 ![zoning page search project](https://cdn.discordapp.com/attachments/1027579543181078582/1038108008577773588/Capture_decran_2022-11-04_a_14.38.21.png)
 
+### Zoning page Update
+
+![IMG_2172](https://user-images.githubusercontent.com/77837284/201119774-214c1526-fea6-4a1f-9e77-75adb42d0c31.jpg)
+![IMG_2174](https://user-images.githubusercontent.com/77837284/201119803-b8242189-37e7-44f5-b6b4-09b3f3ad89e4.jpg)
+
 
 ## What Is Wireframe?
 The wireframe is the logical continuation of zoning. Each block produced in the previous step is given a label: image, text, or video. 
@@ -47,5 +52,7 @@ A mockup is an interface image that has been transformed into a dynamic and navi
 The prototype stage is when the interfaces become functional.
 
 We will use the [graphic charter](https://docs.google.com/presentation/d/1Qnaewt9YcsMf1rfcOCMnXvie7jGucrEh/edit?usp=sharing&ouid=102306136612372614687&rtpof=true&sd=true) proposed by company.
+
+
 
 
