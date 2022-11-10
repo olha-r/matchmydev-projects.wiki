@@ -22,8 +22,8 @@ By defining the general organization of pages at an early stage and showing it t
 
 ### Zoning page Update
 
-![IMG_2172](https://user-images.githubusercontent.com/77837284/201120866-b01cb535-20ac-414e-9a80-6d3f9e816922.jpg)
-![IMG_2174](https://user-images.githubusercontent.com/77837284/201120870-802c26e5-5d46-4c4d-8b24-3ee66349a38b.jpg)
+![IMG_2172](https://user-images.githubusercontent.com/77837284/201121142-47db549e-e063-453d-98ac-893cdb67e3b7.jpg)
+![IMG_2174](https://user-images.githubusercontent.com/77837284/201121145-cbbaa406-f2e1-4cb5-943a-a3f08b09ee8f.jpg)
 
 
 ## What Is Wireframe?
@@ -52,3 +52,4 @@ A mockup is an interface image that has been transformed into a dynamic and navi
 The prototype stage is when the interfaces become functional.
 
 We will use the [graphic charter](https://docs.google.com/presentation/d/1Qnaewt9YcsMf1rfcOCMnXvie7jGucrEh/edit?usp=sharing&ouid=102306136612372614687&rtpof=true&sd=true) proposed by company.
+
