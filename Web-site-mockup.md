@@ -41,8 +41,8 @@ The wireframe, as a useful communication tool, helps clients express their wishe
 ![wireframe page search project mobile](https://cdn.discordapp.com/attachments/1027579543181078582/1039203067612102666/Capture_decran_2022-11-07_a_16.31.45.png)
 
 ### Wireframe of page Update project
-<img width="628" alt="Capture d’écran 2022-11-10 à 15 21 27" src="https://user-images.githubusercontent.com/77837284/201116632-61e8282d-bd8a-42a0-9b0c-6077dc030176.png">
 
+<img width="494" alt="Capture d’écran 2022-11-10 à 15 37 42" src="https://user-images.githubusercontent.com/77837284/201120110-ea001637-ae01-4b13-ac4b-b10f58adcaf1.png">
 <img width="271" alt="Capture d’écran 2022-11-10 à 15 21 38" src="https://user-images.githubusercontent.com/77837284/201116811-0ccbb347-4f9c-4c59-b942-d49545774be4.png">
 
 ## What Is Mockup?
@@ -52,7 +52,4 @@ A mockup is an interface image that has been transformed into a dynamic and navi
 The prototype stage is when the interfaces become functional.
 
 We will use the [graphic charter](https://docs.google.com/presentation/d/1Qnaewt9YcsMf1rfcOCMnXvie7jGucrEh/edit?usp=sharing&ouid=102306136612372614687&rtpof=true&sd=true) proposed by company.
-
-
-
 
