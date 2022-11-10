@@ -21,8 +21,8 @@ By defining the general organization of pages at an early stage and showing it t
 ![zoning page search project](https://cdn.discordapp.com/attachments/1027579543181078582/1038108008577773588/Capture_decran_2022-11-04_a_14.38.21.png)
 
 ### Zoning page Update
-
-
+![IMG_2172](https://user-images.githubusercontent.com/77837284/201120521-1842b23e-7e14-4236-9187-e06abf764292.jpg)
+![IMG_2174](https://user-images.githubusercontent.com/77837284/201120523-45503a24-1ec3-48ca-8784-0611cedd3d23.jpg)
 
 
 ## What Is Wireframe?
